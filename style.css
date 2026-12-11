@@ -1,0 +1,44 @@
+
+body {
+    background-color: #17151d;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #292531;
+    width: 80%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1 {
+    color: #c56aff;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #a94de0;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8032b5;
+}
+
+#resultado {
+    color: #d9a0ff;
+    font-weight: bold;
+}
